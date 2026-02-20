@@ -1,2 +1,6 @@
-megamentes.db
+venv/
 __pycache__/
+*.pyc
+megamentes.db
+instance/
+.env
