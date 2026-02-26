@@ -22,3 +22,11 @@ CREATE TABLE clientes (
     vendedor_id INTEGER,
     FOREIGN KEY (vendedor_id) REFERENCES usuarios (id)
 );
+
+CREATE TABLE recursos (
+	id INTEGER PRIMARY KEY AUTOINCREMENT,
+	titulo TEXT NOT NULL,
+	descripcion TEXT,
+	tipo TEXT,
+	nombre_archivo TEXT NOT NULL
+);

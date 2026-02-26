@@ -8,7 +8,11 @@ main = Blueprint("main", __name__)
 
 @main.route("/")
 def home():
-    return "<h1>Customer Relationship Management MEGAMENTES FUNCIONANDO CORRECTAMENTE</h1>"
+    return render_template("home.html")
+    
+@main.route("/info")
+def info():
+	return """<h2>INFORMACION DEL MÉTODO BEBÉ POLÍGLOTA</h2><p>Aquí irá el contenido que muestran a los padres sobre el método...</p>"""
 
 
 @main.route("/login", methods=["GET", "POST"])
